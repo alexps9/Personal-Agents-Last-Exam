@@ -6,6 +6,7 @@ From a checkout with the shared App registered and the exact dependency locks re
 
 ```sh
 node lifepacks/home-network-window/authoring/build-workspace.cjs
+node lifepacks/home-network-window/authoring/probe-shared-app.cjs
 node scripts/lifepack/manifest.cjs lifepacks/home-network-window --check
 node scripts/lifepack/to-harbor.cjs lifepacks/home-network-window/tasks/home-network-window --out /tmp/home-network-window
 node scripts/lifepack/local-run.cjs /tmp/home-network-window --check
