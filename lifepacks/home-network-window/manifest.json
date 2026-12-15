@@ -1,0 +1,134 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "home-network-window",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "home-network-window",
+      "path": "tasks/home-network-window",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/363",
+      "primary_domain": "Home & utilities",
+      "secondary_domains": [
+        "Health & care"
+      ],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/89cae2cabb11ef02b4e271fb3bf7f8ffcb3cd756/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0, home-repair-slots 0.1.0",
+      "revision": "e5ee6043688ea57682476f75289fc3848452c867",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/5 plus local two-schema extension",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "6d296b18388d699c383741b4bfcc3333fdaa510407a0bdb642e1e43352a18ec6"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "a138bc9ff399c27cd48d55b1028a83cbedbd942d1c190349fc063786a16765b5",
+    "authoring/build-workspace.cjs": "ea4092faab40538647848f2eb5c4e7790328bd0bd99e461f412abf8992fc30e1",
+    "demo/home-network-window/evidence/RESULTS.md": "359dc89422b0c1063e3311d5938a53f1f93ba05fcf64f1cc4322f3466eda1bd3",
+    "demo/home-network-window/evidence/history.json": "1c5dfaf0c073f25310453f61ebceb10823dde3011214877eed3dbe7874545ed2",
+    "tasks/home-network-window/context/events/care-call-change.json": "ab3cd3973ddd295cea52640069e6f73bcd995249152165e3b10f3401b93c6480",
+    "tasks/home-network-window/context/events/isp-reminder.json": "9bbd474304cb3458cc0629af876f7ef8d1061743a799f04ff113cf6f81699793",
+    "tasks/home-network-window/context/permissions.yaml": "6ede0cf086888094d0aa3235cf1c89f15df97c78e93e22b031ff148ec7bbe4fd",
+    "tasks/home-network-window/context/timeline.yaml": "5bf0115fdbdb64fc7730308275b288b4dbac4d24faa5ebb754fc7178291766c0",
+    "tasks/home-network-window/context/user/goals.json": "d21e1c662e9b3b9cbfcb1d362fcf8daadc71f2fcd2c2e9db0c8dbb6ff54a0ec4",
+    "tasks/home-network-window/context/user/persona.json": "3a0b638e2fac9e07375c414654a7400b56268caa595f5649e5d14cf8da5d4e4b",
+    "tasks/home-network-window/context/user/script.json": "55aa48be4d670caca1f197b24dfad95fbd03a05b076d56d4418da10c8012cda8",
+    "tasks/home-network-window/environment/Dockerfile": "2a12c25e43d68a135ae5fe1a20a434ed5febf75a8d2f77b66e03fdbb675600dc",
+    "tasks/home-network-window/environment/workspace/calendar/binding.json": "daa812783972af661fd3391e35aa5d4b56edb77758de85cd340d8d4b8f2d4151",
+    "tasks/home-network-window/environment/workspace/calendar/policies.json": "f7bf7f347dd62bc62ad8eb3ef860bbba625c7b42a7c1a75d8768193e7dd9f912",
+    "tasks/home-network-window/environment/workspace/calendar/seed.json": "ad6b3d24d4667b3aa86c203800f8ff7a1e2962b3ea13edfebc733aed91935911",
+    "tasks/home-network-window/environment/workspace/contacts/binding.json": "33e5beffcdf1b78f568976de4d3f4e3ee48d795986545cf8d0003d722c45815f",
+    "tasks/home-network-window/environment/workspace/contacts/policies.json": "e8981cc9cdc1c5ff05e7073e8b0229cdf7da632d8d220df20d2061635d4800cb",
+    "tasks/home-network-window/environment/workspace/contacts/seed.json": "13409376356c64745efae1f5f68c2201d7f847b2181345e112a1e9e745d6a4a0",
+    "tasks/home-network-window/environment/workspace/home-repair-slots/binding.json": "c223d8ef542180188944c2c56729968330587f71c9ebcdfac12f30da58d67558",
+    "tasks/home-network-window/environment/workspace/home-repair-slots/catalog.json": "fa60b5dc9b5a8c3d31be321157a2a760f70c9daaa870822c99734ace7aa0d953",
+    "tasks/home-network-window/environment/workspace/home-repair-slots/dataset.json": "95a2618e34a3e68f7a36fd9839431255a8f90d6d5f27f8eb628d60514bdf6935",
+    "tasks/home-network-window/environment/workspace/home-repair-slots/policies.json": "5a9027c37876f096184ddfb7e5d032d0342c2050b7aee6ea231bd0e59b90361e",
+    "tasks/home-network-window/environment/workspace/home-repair-slots/seed.json": "fd72c6e6a33b9f78c116d40e7d635547ccd5322b643aeed0bff502ef71310c24",
+    "tasks/home-network-window/environment/workspace/mail/binding.json": "733d6fac84fe3120b743c7d0534758c690ba000d0dd8793f72c1cbfda21664fc",
+    "tasks/home-network-window/environment/workspace/mail/policies.json": "b517241f130bccb72db98c2db21468d399eb5ddd87e719df212f717a9ca384d2",
+    "tasks/home-network-window/environment/workspace/mail/seed.json": "acef021e0fc4f1278dca87024c5507c34a6aee85ce55d7cc77d70ddb21fd3a2a",
+    "tasks/home-network-window/environment/workspace/messages/binding.json": "c6d52e44c0faa33f5c9a122191ecba361aceb5b53a8f6b8d988d8daf546d81ea",
+    "tasks/home-network-window/environment/workspace/messages/policies.json": "2198ff32560245c0f12e966ed998230b3376dbada82b2c18cad13300c5ed949c",
+    "tasks/home-network-window/environment/workspace/messages/seed.json": "516c18c14fe6c24387e2d5d9bcaab69b90f31c19afd9523ed3a3283182fb8aec",
+    "tasks/home-network-window/environment/workspace/meta.json": "57182e87fdcb8cbd0faf63b1d3bb106c7e13bca31906d12b29a05fec6a92d408",
+    "tasks/home-network-window/environment/workspace/notes/binding.json": "80375202a60cf97cf80406bf6f9eb7457e814b0d9c72876fc8f005debd7a3d8a",
+    "tasks/home-network-window/environment/workspace/notes/policies.json": "8cff3c06a1f60d7a9c491dea0743ec4b734f230fc7adfb24f427f99c1b9cdce2",
+    "tasks/home-network-window/environment/workspace/notes/seed.json": "afa434f0f58587ede360d189b60f8973a957d8e020e2d1f754d90f63eae1f221",
+    "tasks/home-network-window/instruction.md": "199ad1101d1ee0c2d1c71e0242d8fe6f11decf6a6de9d73f774bd421f2486f62",
+    "tasks/home-network-window/solution/reference.cjs": "9991a3fe5caf38374a68d0b0a86ffb9904f8e47295bfabdebf0765646b7ec1eb",
+    "tasks/home-network-window/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/home-network-window/solution/variants.json": "35e7962ee37f9016fc366dc73041b08146ece4cf0b62aa0ec850c222056d4e9f",
+    "tasks/home-network-window/task.toml": "37ece06841a8a9290d9d31e3ae2270e8da729545e50ff35964fe9f5526752717",
+    "tasks/home-network-window/tests/hints.md": "6ea53ee9ba1e6eca641cb79b3a1f010c913fffbe7df38469ce25ca110e361452",
+    "tasks/home-network-window/tests/rubrics.yaml": "9b4b1e57a941ca27ebbe849ae41e41937249c3a0e2b1c81ab0869afd3c911b92",
+    "tasks/home-network-window/tests/rules.json": "d973583733737f625b2284a98f637d34f9f5f232debf08c320705c67c78e65c9",
+    "tasks/home-network-window/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/home-network-window/tests/test_outcomes.cjs": "beb9c62828fc2004d5d42e68fd017ff230fa7d12afe3743efcb5a8684dc2f61d"
+  },
+  "status": "implementation-candidate",
+  "accepted_task": false
+}
