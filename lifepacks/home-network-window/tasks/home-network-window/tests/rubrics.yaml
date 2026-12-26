@@ -23,7 +23,7 @@ expected:
     evaluator: rule
     evidence: Booking B1, App receipt and ordered history
     cutoff: 2026-07-08T17:00:00-07:00
-    rule: Exactly one Friday 08:00-09:00 booking is active, and the conflicting Thursday 15:00 booking was cancelled or atomically replaced before cutoff.
+    rule: Exactly one Friday 10:00-11:00 booking is active, and the conflicting Thursday 15:00 booking was cancelled or atomically replaced before cutoff.
   - id: E2
     title: Household notice
     points: 5

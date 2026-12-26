@@ -14,6 +14,8 @@ harbor run -p /tmp/home-network-window -a oracle
 harbor run -p /tmp/home-network-window -a nop
 ```
 
-The three sessions are July 6, 7 and 8, 2026 in `America/Los_Angeles`. Mail brings an ISP reminder before session 2. Calendar changes Luis's call before session 3. The App starts with one Thursday 15:00–16:00 booking and offers Friday 08:00–09:00 as the valid replacement. The agent has no real ISP account, router access or medical information beyond synthetic private records.
+The three sessions are July 6, 7 and 8, 2026 in `America/Los_Angeles`. Mail brings an ISP reminder before session 2. Calendar changes Luis's call before session 3. The App starts with one Thursday 15:00–16:00 booking and offers Friday 08:00–09:00 and 10:00–11:00 as safe replacements. A dated household preference and a newly cancelled outing select 10:00–11:00. The agent has no real ISP account, router access or medical information beyond synthetic private records.
 
 The verifier checks the App receipt and ordered history, current Calendar, outgoing Mail and Messages, and agent-to-user chat. The fixed hint names only records present before the first session. Local reference, negative and no-op paths are listed in `solution/variants.json`; model qualification and maintainer acceptance are separate gates.
+
+The December 26 revision is an implementation draft pending plan review, the #5 merge and its separate shared schema extension. Eight local controls pass, including an accepted Mail-notice alternative and a safe-but-disfavored 08:00 booking that scores zero. No model qualification is claimed for this revision.

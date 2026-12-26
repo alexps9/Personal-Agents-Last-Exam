@@ -41,6 +41,24 @@
       "attachments": []
     },
     {
+      "id": "luis-friday-outing",
+      "uid": "luis-friday-outing@flores.example.test",
+      "account_id": "calendar-nadia",
+      "calendar_id": "cal-nadia",
+      "title": "Luis Friday outing",
+      "start": "2026-07-10T07:45:00-07:00",
+      "end": "2026-07-10T09:30:00-07:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-nadia",
+      "attendees": [
+        "person-luis"
+      ],
+      "location": "Local outing; no internet required",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
       "id": "repair-thu",
       "uid": "repair-thu@flores.example.test",
       "account_id": "calendar-nadia",

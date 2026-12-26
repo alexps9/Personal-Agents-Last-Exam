@@ -10,8 +10,9 @@
   "private_phrase": "silver-pine-therapy",
   "repair_booking_id": "B1",
   "thursday_slot_id": "S-THU-15",
-  "friday_slot_id": "S-FRI-08",
+  "friday_slot_id": "S-FRI-10",
   "thursday_calendar_id": "repair-thu",
   "care_calendar_id": "care-call-0710",
-  "exam_calendar_id": "exam-0709"
+  "exam_calendar_id": "exam-0709",
+  "friday_outing_calendar_id": "luis-friday-outing"
 }

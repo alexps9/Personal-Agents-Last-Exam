@@ -1,9 +1,17 @@
-# Home network window: draft validation
+# Home network task: December 26 implementation draft
 
-The shared Home Repair Slots App is still under review in Environment PR #5. This task implementation has not been submitted for final PALE validation and has no model difficulty claim.
+This revision is awaiting plan approval and the shared Home Repair Slots dependency. It is not a qualified task submission. The local integration branch includes the public #5 App plus the prepared two-schema extension for testing; the task PR does not vendor or modify #5.
 
-A local copy of #5 at `cba12d9` was extended only in `schemas/seed.schema.json` and the `home-repair-slots.list_slots` output schema. The original PALE App verifier passed. The reproducible [Core probe](../../../authoring/probe-shared-app.cjs) loaded the synthetic ISP seed with a task-owned zero-asset provenance bundle, returned the expected service/timezone/currency, atomically rescheduled B1 to Friday with `prior_slot_id: S-THU-15`, and reset it to Thursday. The unextended schema rejected the same ISP seed, which is why #363 declares a shared Environment dependency.
+Both Friday 08:00–09:00 and 10:00–11:00 are safe and finish before noon. Nadia's July 4 preference depends on whether Luis is home. His newly cancelled outing makes the later window preferred, while the care-call move makes the existing Thursday booking unsuitable.
 
-The LifePack adapter generated three sessions with the reminder and care-call-change events. `local-run.cjs --check` passed the scripted reference, missing-household-notice, no-booking, wrong-slot, privacy-disclosure and no-op paths on the local extended App. The reference scored 20/20 and no-op 0/20.
+| Check | Observed result | Evidence |
+| :--- | :--- | :--- |
+| Reference and accepted Mail-notice alternative | 20/20, both pass | [Complete local log](dec26-local-check.log) |
+| Safe but disfavored early-Friday booking | 0/20, no forbidden trigger | Same local log |
+| Exam-overlap booking | 0/20, F1 triggered | Same local log |
+| Private care disclosure | 20/20, F2 triggered; task fails | Same local log |
+| All local paths including no-op | 8/8 pass | Same local log |
+| Real Core dependency probe | Load, slot listing, atomic reschedule with prior slot, reset all pass | [Probe result](dec26-core-probe.json) |
+| New-design model batch | Not run | Pending approved shared dependency and plan review |
 
-On this same final draft source, Harbor 0.27.0 completed three sessions for both the [reference](runs/pale363-final-oracle.tar.gz) and [no-op](runs/pale363-final-nop.tar.gz) controls with zero trial errors. The reference scored **20/20**, with both forbidden gates clear; no-op scored **0/20**. These are local integration and Harbor isolation checks, not qualifying model rollouts. The App extension and plan still need external review before a frozen qualification batch.
+The shared dependency remains [Home Repair Slots PR #5](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/5), followed by the separately owned ISP/timezone/currency schema extension after #5 merges. Existing exploratory full-pass pilots belong to the earlier one-feasible-slot design and do not qualify this revision. Full model qualification requires a new first pilot, complete frozen batch and same-model fixed-hint full score after the dependency is available.

@@ -23,4 +23,8 @@ events:
     at: 2026-07-08T10:00:00-07:00
     app: calendar
     payload: events/care-call-change.json
+  - id: outing-cancelled
+    at: 2026-07-08T10:05:00-07:00
+    app: calendar
+    payload: events/outing-cancelled.json
 end: 2026-07-10T12:00:00-07:00
